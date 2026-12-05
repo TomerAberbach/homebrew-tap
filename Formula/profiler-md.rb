@@ -1,8 +1,8 @@
 class ProfilerMd < Formula
   desc "Convert performance profiles to human and LLM friendly Markdown"
   homepage "https://github.com/TomerAberbach/profiler-md"
-  url "https://registry.npmjs.org/profiler-md/-/profiler-md-0.10.1.tgz"
-  sha256 "c47cd023938c4e84821089255fae2ad25a0ca69fe8ff9d9da987c51b3c0dbbd5"
+  url "https://registry.npmjs.org/profiler-md/-/profiler-md-0.10.2.tgz"
+  sha256 "beb0fa569c54dddda1eb78fd3a6998189d5b8594d1037d29a2c150458d731bdb"
   license "MIT"
 
   depends_on "node"
